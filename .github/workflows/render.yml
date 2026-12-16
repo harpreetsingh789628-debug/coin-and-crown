@@ -1,0 +1,24 @@
+name: Render videos
+on:
+  workflow_dispatch:
+  push:
+    paths: ['videos/**', 'make.py', '.github/workflows/render.yml']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-freefont-ttf
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install kokoro soundfile numpy pillow
+      - run: python make.py
+      - name: Publish to the "videos" release
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release view videos >/dev/null 2>&1 || gh release create videos --title "Rendered videos" --notes "Built automatically"
+          gh release upload videos out/*.mp4 out/*.jpg --clobber

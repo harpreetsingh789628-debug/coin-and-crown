@@ -1,0 +1,12 @@
+{
+ "voice": "hm_omega",
+ "title": "Police ka video call? Ruko! Digital Arrest Scam #shorts",
+ "description": "Digital arrest jaisa kuch nahi hota. Call kaato, paise mat bhejo, 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #DigitalArrest #Shorts",
+ "scenes": [
+  {"type":"call","title":"Police ka\nvideo call?","caller":"\"Police Officer\"","say":"रुको! पुलिस का वीडियो कॉल आया है? पहले ये सुनो।"},
+  {"type":"chat","title":"Scammer kehta hai:","items":["\"Aapka parcel pakda gaya\"","\"Call mat kaatna\"","\"Kisi ko mat batana\"","\"Abhi paise bhejo\""],"say":"वो कहते हैं, आपका पार्सल पकड़ा गया है। कॉल मत काटना। किसी को मत बताना। अभी पैसे भेजो।"},
+  {"type":"big","title":"\"Digital Arrest\"\njaisa kuch\nNAHI hota","sub":"Yeh sirf ek scam hai","say":"सच ये है कि भारत के कानून में डिजिटल अरेस्ट जैसा कुछ नहीं होता।"},
+  {"type":"steps","title":"Kya karein?","items":["Call turant kaato","Paise mat bhejo","1930 par call karo"],"say":"कॉल तुरंत काटो। पैसे मत भेजो। उन्नीस सौ तीस पर कॉल करो, या साइबर क्राइम पोर्टल पर शिकायत करो।"},
+  {"type":"end","title":"Ghar walon ko\nyeh bhejo","say":"ये वीडियो अपने घर वालों को ज़रूर भेजो।"}
+ ]
+}
