@@ -16,7 +16,8 @@
    "type": "call",
    "title": "Call kiya to...",
    "caller": "\"Bijli Officer\"",
-   "say": "उस नंबर पर कॉल करोगे, तो नकली अफ़सर बात करेगा।"
+   "say": "उस नंबर पर कॉल करोगे, तो नकली अफ़सर बात करेगा।",
+   "label": "PHONE CALL"
   },
   {
    "type": "chat",

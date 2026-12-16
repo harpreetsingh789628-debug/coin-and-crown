@@ -115,7 +115,7 @@ def draw_scene(d, sc, t, dur):
             d.ellipse([540-r,y+430-r,540+r,y+430+r], outline=RED+(int(120*(1-q)),), width=6)
         card(d,[x,y,x+540,y+900],(24,33,62,255),(90,106,155,255))
         person(d,x+270,y+210,120)
-        for i,(line,s,c) in enumerate([('VIDEO CALL',56,WHITE),(sc['caller'],52,GOLD),('unknown number',38,GREY)]):
+        for i,(line,s,c) in enumerate([(sc.get('label','VIDEO CALL'),56,WHITE),(sc['caller'],52,GOLD),('unknown number',38,GREY)]):
             f=font(fit(d,line,s,480)); d.text((x+270-d.textlength(line,font=f)/2, y+380+i*85), line, font=f, fill=c)
         for cx,c in ((x+150,RED),(x+390,GREEN)):
             d.ellipse([cx-70,y+690,cx+70,y+830], fill=c+(255,))

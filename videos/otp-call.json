@@ -7,7 +7,8 @@
    "type": "call",
    "title": "Bank se\ncall?",
    "caller": "\"Bank Manager\"",
-   "say": "बैंक मैनेजर बनकर कोई कॉल करे, तो सावधान!"
+   "say": "बैंक मैनेजर बनकर कोई कॉल करे, तो सावधान!",
+   "label": "PHONE CALL"
   },
   {
    "type": "chat",
