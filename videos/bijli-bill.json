@@ -1,0 +1,46 @@
+{
+ "voice": "hf_alpha",
+ "title": "Aaj raat bijli kategi? Fake SMS scam #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "chat",
+   "title": "SMS aaya:",
+   "items": [
+    "\"Aaj raat bijli kat jayegi\"",
+    "\"Is number par call karo\""
+   ],
+   "say": "मैसेज आया कि आज रात बिजली कट जाएगी? घबराओ मत।"
+  },
+  {
+   "type": "call",
+   "title": "Call kiya to...",
+   "caller": "\"Bijli Officer\"",
+   "say": "उस नंबर पर कॉल करोगे, तो नकली अफ़सर बात करेगा।"
+  },
+  {
+   "type": "chat",
+   "title": "Phir bolega:",
+   "items": [
+    "\"Yeh app download karo\"",
+    "\"Sirf 10 rupaye bhejo\""
+   ],
+   "say": "वो कहेगा, ये ऐप डाउनलोड करो, बस दस रुपये भेजो। ऐप से वो आपकी स्क्रीन देख सकता है।"
+  },
+  {
+   "type": "steps",
+   "title": "Sahi tareeka",
+   "items": [
+    "SMS ke number par call nahi",
+    "Official app par bill check karo",
+    "Screen share app install nahi"
+   ],
+   "say": "मैसेज वाले नंबर पर कॉल मत करो। बिजली कंपनी के असली ऐप पर बिल देखो। स्क्रीन शेयर ऐप इंस्टॉल मत करो।"
+  },
+  {
+   "type": "end",
+   "title": "Padosi ko bhi\nbatao",
+   "say": "अपने पड़ोसी को भी बताओ।"
+  }
+ ]
+}

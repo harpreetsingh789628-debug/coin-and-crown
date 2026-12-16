@@ -1,0 +1,44 @@
+{
+ "voice": "hf_alpha",
+ "title": "Paise lene ke liye UPI PIN? Kabhi nahi! #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "big",
+   "title": "Paise LENE ke liye\nPIN?",
+   "sub": "Kabhi nahi!",
+   "say": "पैसे लेने के लिए यू पी आई पिन कभी नहीं डालना पड़ता।"
+  },
+  {
+   "type": "chat",
+   "title": "Scam aise hota hai:",
+   "items": [
+    "\"Aapka saaman khareedna hai\"",
+    "\"QR bhej raha hoon\"",
+    "\"PIN daalo, paise aayenge\""
+   ],
+   "say": "कोई कहता है, आपका सामान खरीदना है। क्यू आर भेजता है, और कहता है पिन डालो, पैसे आ जाएंगे।"
+  },
+  {
+   "type": "big",
+   "title": "PIN daala =\npaise GAYE",
+   "sub": "PIN sirf paise bhejne ke liye",
+   "say": "पिन डालते ही पैसे आपके खाते से चले जाते हैं।"
+  },
+  {
+   "type": "steps",
+   "title": "Yaad rakho",
+   "items": [
+    "Lene ke liye PIN nahi",
+    "Anjaan QR scan mat karo",
+    "Fraud ho to 1930"
+   ],
+   "say": "पैसे लेने के लिए पिन नहीं चाहिए। अनजान क्यू आर स्कैन मत करो। धोखा हो जाए तो उन्नीस सौ तीस पर कॉल करो।"
+  },
+  {
+   "type": "end",
+   "title": "Dukandaar dost\nko bhejo",
+   "say": "ये अपने दुकानदार दोस्त को भेजो।"
+  }
+ ]
+}

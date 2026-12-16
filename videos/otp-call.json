@@ -1,0 +1,44 @@
+{
+ "voice": "hm_omega",
+ "title": "Bank se call aaya? OTP mat dena #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "call",
+   "title": "Bank se\ncall?",
+   "caller": "\"Bank Manager\"",
+   "say": "बैंक मैनेजर बनकर कोई कॉल करे, तो सावधान!"
+  },
+  {
+   "type": "chat",
+   "title": "Woh bolega:",
+   "items": [
+    "\"Aapka card block hoga\"",
+    "\"KYC abhi karo\"",
+    "\"OTP bataiye\""
+   ],
+   "say": "आपका कार्ड ब्लॉक होने वाला है। के वाई सी अभी करो। ओ टी पी बताइए।"
+  },
+  {
+   "type": "big",
+   "title": "Bank kabhi\nOTP nahi\nmaangta",
+   "sub": "PIN aur CVV bhi nahi",
+   "say": "असली बैंक कभी फोन पर ओ टी पी, पिन या सी वी वी नहीं मांगता।"
+  },
+  {
+   "type": "steps",
+   "title": "Kya karein?",
+   "items": [
+    "Call kaat do",
+    "Card ke number par call karo",
+    "OTP kisi ko mat do"
+   ],
+   "say": "कॉल काट दो। अपने कार्ड के पीछे लिखे नंबर पर खुद कॉल करो। ओ टी पी किसी को मत दो।"
+  },
+  {
+   "type": "end",
+   "title": "Mummy Papa ko\nbhejo",
+   "say": "ये मम्मी पापा को ज़रूर भेजो।"
+  }
+ ]
+}

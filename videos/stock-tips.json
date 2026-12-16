@@ -1,0 +1,38 @@
+{
+ "voice": "hm_omega",
+ "title": "Guaranteed double paisa? Stock tip scam #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "chat",
+   "title": "Group mein:",
+   "items": [
+    "\"Guaranteed double paisa\"",
+    "\"Aaj hi invest karo\"",
+    "\"Profit screenshot dekho\""
+   ],
+   "say": "पैसा पक्का डबल होगा, आज ही लगाओ, ये प्रॉफ़िट का स्क्रीनशॉट देखो।"
+  },
+  {
+   "type": "big",
+   "title": "Guaranteed\nreturn?\nRED FLAG",
+   "sub": "Market mein guarantee nahi",
+   "say": "शेयर बाज़ार में पक्के मुनाफ़े की गारंटी कोई नहीं दे सकता।"
+  },
+  {
+   "type": "steps",
+   "title": "Check karo",
+   "items": [
+    "SEBI registration dekho",
+    "Anjaan app mein paisa nahi",
+    "Screenshot par bharosa nahi"
+   ],
+   "say": "सेबी की वेबसाइट पर रजिस्ट्रेशन जांचो। अनजान ऐप में पैसा मत डालो। स्क्रीनशॉट पर भरोसा मत करो।"
+  },
+  {
+   "type": "end",
+   "title": "Invest karne wale\ndost ko bhejo",
+   "say": "निवेश करने वाले दोस्त को ये भेजो।"
+  }
+ ]
+}

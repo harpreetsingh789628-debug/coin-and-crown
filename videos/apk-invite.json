@@ -1,0 +1,47 @@
+{
+ "voice": "hf_alpha",
+ "title": "Shaadi card ya virus? .apk file se bacho #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "chat",
+   "title": "WhatsApp par aaya:",
+   "items": [
+    "\"Shaadi ka card dekho\"",
+    "invite.apk"
+   ],
+   "say": "व्हाट्सऐप पर शादी का कार्ड आया? रुको, फ़ाइल का नाम देखो।"
+  },
+  {
+   "type": "big",
+   "title": ".apk =\nAPP hai,\ncard nahi",
+   "sub": "Install kiya to phone khatre mein",
+   "say": "अगर नाम के आखिर में ए पी के है, तो वो कार्ड नहीं, ऐप है।"
+  },
+  {
+   "type": "chat",
+   "title": "Yeh app kar sakta hai:",
+   "items": [
+    "SMS padhna",
+    "OTP churana",
+    "Contacts ko message bhejna"
+   ],
+   "say": "ऐसा ऐप आपके मैसेज पढ़ सकता है, ओ टी पी चुरा सकता है, और आपके दोस्तों को भी फ़ाइल भेज सकता है।"
+  },
+  {
+   "type": "steps",
+   "title": "Bacho aise",
+   "items": [
+    "APK file mat kholo",
+    "Sender ko call karke poocho",
+    "Install ho gaya? Net band karo"
+   ],
+   "say": "ऐसी फ़ाइल मत खोलो। भेजने वाले को कॉल करके पूछो। गलती से इंस्टॉल हो जाए, तो इंटरनेट बंद करो और बैंक को बताओ।"
+  },
+  {
+   "type": "end",
+   "title": "Family group mein\nshare karo",
+   "say": "इसे फ़ैमिली ग्रुप में भेजो।"
+  }
+ ]
+}

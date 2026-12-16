@@ -1,0 +1,34 @@
+{
+ "voice": "hm_omega",
+ "title": "Video like karke paise? Task job scam #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "big",
+   "title": "Video like karo,\npaise kamao?",
+   "sub": "Pehle ye dekho",
+   "say": "वीडियो लाइक करो और पैसे कमाओ? पहले ये देखो।"
+  },
+  {
+   "type": "steps",
+   "title": "Jaal aise banta hai",
+   "items": [
+    "Chhota payment milta hai",
+    "VIP task mein paise maangte hain",
+    "Withdraw band ho jaata hai"
+   ],
+   "say": "पहले थोड़े पैसे मिलते हैं। फिर बड़े टास्क के लिए पैसे मांगते हैं। आखिर में निकासी बंद हो जाती है।"
+  },
+  {
+   "type": "big",
+   "title": "Job deke\nPAISE maange\n= SCAM",
+   "sub": "Registration fee bhi",
+   "say": "जो नौकरी देने के लिए आपसे ही पैसे मांगे, उस पर भरोसा मत करो।"
+  },
+  {
+   "type": "end",
+   "title": "Job dhoondhne wale\ndost ko bhejo",
+   "say": "नौकरी ढूंढ रहे दोस्त को ये भेजो।"
+  }
+ ]
+}
