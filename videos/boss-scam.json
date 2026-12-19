@@ -1,0 +1,38 @@
+{
+ "voice": "hm_omega",
+ "title": "Boss ka WhatsApp message? Pehle ye check karo #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "chat",
+   "title": "WhatsApp par aaya:",
+   "items": [
+    "\"Main meeting mein hoon\"",
+    "\"Gift cards kharid do\"",
+    "\"Baad mein return kar dunga\""
+   ],
+   "say": "आपके बॉस के नाम से मैसेज आया। मैं मीटिंग में हूं, जल्दी गिफ्ट कार्ड खरीद दो।"
+  },
+  {
+   "type": "big",
+   "title": "Number NAYA hai?\nPehle call karo",
+   "sub": "Boss ko khud phone karo",
+   "say": "अगर नंबर नया है, तो पहले अपने बॉस को पुराने नंबर पर कॉल करके पूछो।"
+  },
+  {
+   "type": "steps",
+   "title": "Bacho aise",
+   "items": [
+    "Naye number par paise nahi",
+    "Pehle asli number par call",
+    "Office mein bata do"
+   ],
+   "say": "नए नंबर पर पैसे मत भेजो। असली नंबर पर कॉल करके पक्का करो। ऑफिस में सबको बता दो।"
+  },
+  {
+   "type": "end",
+   "title": "Office group mein\nbhejo",
+   "say": "इसे अपने ऑफिस ग्रुप में भेजो।"
+  }
+ ]
+}

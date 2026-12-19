@@ -1,0 +1,45 @@
+{
+ "voice": "hf_alpha",
+ "title": "Aapka SIM block hoga? TRAI ka call fake hai #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "call",
+   "title": "TRAI se call?",
+   "caller": "\"TRAI Officer\"",
+   "label": "PHONE CALL",
+   "say": "आपको ट्राई से कॉल आया? कहते हैं सिम ब्लॉक हो जाएगा।"
+  },
+  {
+   "type": "chat",
+   "title": "Woh kehte hain:",
+   "items": [
+    "\"Aapke number se fraud hua\"",
+    "\"9 dabao\"",
+    "\"Verification fee do\""
+   ],
+   "say": "आपके नंबर से धोखा हुआ है। नौ दबाओ। वेरिफिकेशन फीस दो।"
+  },
+  {
+   "type": "big",
+   "title": "Call par SIM\nblock nahi\nhota",
+   "sub": "Aisa koi rule nahi",
+   "say": "इस तरह फोन कॉल पर सिम ब्लॉक नहीं किया जाता। ये स्कैम है।"
+  },
+  {
+   "type": "steps",
+   "title": "Kya karein?",
+   "items": [
+    "Call kaat do",
+    "Kuch dabao nahi",
+    "Sanchar Saathi par report"
+   ],
+   "say": "कॉल काट दो। कोई बटन मत दबाओ। संचार साथी पर रिपोर्ट करो।"
+  },
+  {
+   "type": "end",
+   "title": "Ghar mein sabko\nbatao",
+   "say": "घर में सबको बता दो।"
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "voice": "hm_omega",
+ "title": "Refund ke liye QR scan? Scam hai #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "call",
+   "title": "OLX par saaman\nbeche?",
+   "caller": "\"Buyer\"",
+   "label": "CHAT",
+   "say": "आपने ओ एल एक्स पर सामान बेचा? खरीदार कहता है, मैं पैसे भेज रहा हूं।"
+  },
+  {
+   "type": "chat",
+   "title": "Woh bolega:",
+   "items": [
+    "\"QR scan karo\"",
+    "\"Refund process hoga\"",
+    "\"PIN daalo\""
+   ],
+   "say": "वो कहेगा, क्यू आर स्कैन करो, पिन डालो, तभी पैसे मिलेंगे।"
+  },
+  {
+   "type": "big",
+   "title": "QR scan karke\npaise KATTE hain",
+   "sub": "Aate nahi",
+   "say": "क्यू आर स्कैन करने से पैसे कटते हैं, आते नहीं।"
+  },
+  {
+   "type": "steps",
+   "title": "Yaad rakho",
+   "items": [
+    "Paise lene ko scan nahi",
+    "Sirf apna UPI ID do",
+    "Shak ho to block karo"
+   ],
+   "say": "पैसे लेने के लिए स्कैन नहीं करना पड़ता। सिर्फ अपनी यू पी आई आई डी दो। शक हो तो ब्लॉक करो।"
+  },
+  {
+   "type": "end",
+   "title": "Online bechne wale\ndost ko bhejo",
+   "say": "ऑनलाइन सामान बेचने वाले दोस्त को भेजो।"
+  }
+ ]
+}

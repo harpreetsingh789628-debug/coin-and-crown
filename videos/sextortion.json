@@ -1,0 +1,35 @@
+{
+ "voice": "hf_alpha",
+ "title": "Video call par blackmail? Sextortion se kaise bachein #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "call",
+   "title": "Anjaan video call\nuthaya?",
+   "caller": "\"Unknown\"",
+   "label": "VIDEO CALL",
+   "say": "अनजान लड़की का वीडियो कॉल आया और आपने उठा लिया? ये जाल हो सकता है."
+  },
+  {
+   "type": "big",
+   "title": "Recording karke\nblackmail",
+   "sub": "Paise maangte hain",
+   "say": "वो कॉल रिकॉर्ड करके आपको वायरल करने की धमकी देते हैं और पैसे मांगते हैं।"
+  },
+  {
+   "type": "steps",
+   "title": "Kya karein?",
+   "items": [
+    "Paise mat bhejo",
+    "Screenshot save karo",
+    "1930 par call karo"
+   ],
+   "say": "पैसे बिल्कुल मत भेजो। सबूत के लिए स्क्रीनशॉट रखो। उन्नीस सौ तीस पर कॉल करो।"
+  },
+  {
+   "type": "end",
+   "title": "Sharmao mat,\nbaat karo",
+   "say": "शर्माओ मत, किसी अपने से बात करो। आप अकेले नहीं हो।"
+  }
+ ]
+}

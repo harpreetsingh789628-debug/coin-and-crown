@@ -1,0 +1,44 @@
+{
+ "voice": "hm_omega",
+ "title": "Instant loan app ka jaal! Contacts leke blackmail #shorts",
+ "description": "Online scam se bacho. Fraud hua ho to turant 1930 par call karo ya cybercrime.gov.in par report karo.\nVoice is AI-generated.\n#ScamAlert #Shorts",
+ "scenes": [
+  {
+   "type": "big",
+   "title": "5 minute mein\nloan?",
+   "sub": "Pehle ye jaano",
+   "say": "पांच मिनट में लोन मिलेगा? पहले ये जान लो।"
+  },
+  {
+   "type": "chat",
+   "title": "App maangta hai:",
+   "items": [
+    "Contacts ka access",
+    "Gallery ka access",
+    "Bahut zyada byaj"
+   ],
+   "say": "ऐसे ऐप आपके कॉन्टैक्ट्स और फोटो तक पहुंच मांगते हैं, और ब्याज बहुत ज़्यादा लेते हैं।"
+  },
+  {
+   "type": "big",
+   "title": "Na bhara to\ndost-rishtedaaron\nko message",
+   "sub": "Yeh blackmail hai",
+   "say": "न चुकाने पर आपके दोस्तों को मैसेज भेजते हैं। ये ब्लैकमेल है।"
+  },
+  {
+   "type": "steps",
+   "title": "Bacho aise",
+   "items": [
+    "Sirf RBI-registered lender",
+    "Contacts ka access mat do",
+    "Dhamki mile to 1930"
+   ],
+   "say": "सिर्फ आरबीआई से मान्यता प्राप्त लेंडर से लोन लो। कॉन्टैक्ट्स की अनुमति मत दो। धमकी मिले तो उन्नीस सौ तीस पर कॉल करो।"
+  },
+  {
+   "type": "end",
+   "title": "Zaroorat mand\ndost ko bhejo",
+   "say": "ज़रूरतमंद दोस्त को ये भेजो।"
+  }
+ ]
+}
